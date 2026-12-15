@@ -1,0 +1,100 @@
+[
+  {
+    "parcel_id": "VPS1001",
+    "sender": "Sri Ganesh Stores",
+    "destination": "Madurai",
+    "weight_kg": 2.5,
+    "service": "standard"
+  },
+  {
+    "parcel_id": "VPS1002",
+    "sender": "Kaveri Textiles",
+    "destination": "Thanjavur",
+    "weight_kg": 0.8,
+    "service": "express"
+  },
+  {
+    "parcel_id": "VPS1003",
+    "sender": "Arul Pharma",
+    "destination": "Karur",
+    "weight_kg": 12.0,
+    "service": "fragile"
+  },
+  {
+    "parcel_id": "VPS1005",
+    "sender": "Kaveri Textiles",
+    "destination": "Kumbakonam",
+    "weight_kg": 4.2,
+    "service": "standard"
+  },
+  {
+    "parcel_id": "VPS1006",
+    "sender": "Thendral Books",
+    "destination": "Pudukkottai",
+    "weight_kg": 1.0,
+    "service": "express"
+  },
+  {
+    "parcel_id": "VPS1002",
+    "sender": "Kaveri Textiles",
+    "destination": "Thanjavur",
+    "weight_kg": 0.8,
+    "service": "express"
+  },
+  {
+    "parcel_id": "VPS1007",
+    "sender": "Sri Ganesh Stores",
+    "destination": "Namakkal",
+    "weight_kg": 35.0,
+    "service": "standard"
+  },
+  {
+    "parcel_id": "VPS1008",
+    "sender": "Lakshmi Electricals",
+    "destination": "Perambalur",
+    "weight_kg": 6.75,
+    "service": "fragile"
+  },
+  {
+    "parcel_id": "VP1010",
+    "sender": "Arul Pharma",
+    "destination": "Ariyalur",
+    "weight_kg": 3.0,
+    "service": "standard"
+  },
+  {
+    "parcel_id": "VPS1011",
+    "sender": "Meenakshi Sweets",
+    "destination": "Madurai",
+    "weight_kg": 9.1,
+    "service": "express"
+  },
+  {
+    "parcel_id": "VPS1012",
+    "sender": "Kongu Motors",
+    "destination": "Karur",
+    "weight_kg": 18.4,
+    "service": "standard"
+  },
+  {
+    "parcel_id": "VPS1013",
+    "sender": "Thendral Books",
+    "destination": "Tiruchirappalli",
+    "weight_kg": 0.4,
+    "service": "standard"
+  },
+  {
+    "parcel_id": "VPS1014",
+    "sender": "Lakshmi Electricals",
+    "destination": "Thanjavur",
+    "weight_kg": 2.0,
+    "service": "fragile"
+  },
+  {
+    "parcel_id": "VPS1016",
+    "sender": "Sri Ganesh Stores",
+    "destination": "Kumbakonam",
+    "weight_kg": 5.0,
+    "service": "express"
+  }
+]
